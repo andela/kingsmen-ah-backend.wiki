@@ -1,4 +1,5 @@
 ## Welcome to the kingsmen-ah-backend wiki!
 
 ### For your records:
-[Branch Naming Conventions](https://github.com/andela/kingsmen-ah-backend/wiki/Branch-Naming-Conventions)
+- [Branch Naming Conventions](https://github.com/andela/kingsmen-ah-backend/wiki/Branch-Naming-Conventions)
+- [Commit Message Conventions](https://github.com/andela/kingsmen-ah-backend/wiki/Commit-Message-Conventions)
