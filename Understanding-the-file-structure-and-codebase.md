@@ -3,6 +3,9 @@
 * To start the server, run `npm run start:dev`
 * Rename the `.env.sample` to `.env` and update the field to your personal details
 * Run `npm run migrate` to update migrations
+* Run `npm run migrate:undo:all` to undo all migrations
+* Run `npm run migrate:undo` to undo migrations
+* Run `npm run refreshdb` to drop migrations and migrate again(refresh migrations)
 
 ***
 
