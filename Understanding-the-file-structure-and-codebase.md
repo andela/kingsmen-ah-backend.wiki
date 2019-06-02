@@ -2,6 +2,8 @@
 * Install the required packages via `npm install`
 * To start the server, run `npm run start:dev`
 * Rename the `.env.sample` to `.env` and update the field to your personal details
+* Install Postgres of your computer.
+* Install `sequelize-cli` globally by running `npm install -g sequelize-cli`
 * Run `npm run migrate` to update migrations
 * Run `npm run migrate:undo:all` to undo all migrations
 * Run `npm run migrate:undo` to undo migrations
