@@ -58,3 +58,5 @@ feat-[130635935]: implement exactly once delivery
 
 [Delivers #130635935]
 ```
+
+In your commit messages, do not use Finishes/fixes in it if the commit is a `chore`
